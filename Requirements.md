@@ -2,6 +2,5 @@
 * Login
 * Edit customer data
 * Search products
-* Add product to cart
-* Checkout
+* Order products
 * View orders
