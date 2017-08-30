@@ -1,1 +1,1 @@
-Welcome to the store wiki!
+[Requirements](Requirements)
